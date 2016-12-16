@@ -8,7 +8,9 @@ All change proposals should have a page in this wiki whose title starts with "Pr
 
 - Problem Description
 - Proposal
+- Example (optional)
 - Rationale
+- Current Practice (optional)
 - Cost to implementors
 	- Front end
 	- Back ends
