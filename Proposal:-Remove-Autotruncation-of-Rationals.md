@@ -13,7 +13,7 @@ Implementing this change would mean removing some special-case code from the typ
 ## Backends 
 Implementing this proposed change would result in smaller backends.  All backends and their generated models contain code to check for and implement auto-truncation.  This code would have to be removed and the changes tested.
 ## Tools
-(tbd)
+- KeY ABS: simplifies support; favorable to this change.
 
 # Cost to users
 Existing models that use auto-truncation would no longer type-check and would have to be fixed.  The required changes are local to the location of the error and amount to explicitly calling `truncate()`. 
